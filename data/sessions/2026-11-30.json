@@ -1,0 +1,274 @@
+{
+  "date": "2026-11-30",
+  "type": "automatique (flux RSS, notation par mots-clés)",
+  "window": {
+    "from": "2026-11-16",
+    "to": "2026-11-30"
+  },
+  "examined": 30,
+  "examinedNote": "Entrées des flux RSS lues ; seules celles parues depuis la dernière session et non déjà connues sont évaluées.",
+  "items": [
+    {
+      "id": "2026-11-30-github-blog-more-agents-fewer-blind-spots-inside-git",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+      "theme": "agents-ia",
+      "horizon": [
+        "H2",
+        "H3"
+      ],
+      "source": "github-blog",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "lang": "en",
+      "publishedAt": "2026-11-30",
+      "collectedAt": "2026-11-30",
+      "relevance": 5,
+      "credibility": 5,
+      "novelty": 5,
+      "efficacy": 3,
+      "utility": 5,
+      "crossChecked": true,
+      "crossCheckWith": [
+        "https://devblogs.microsoft.com/dotnet/modernize-dotnet-apps-for-windows-arm64/",
+        "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
+      ],
+      "weakSignal": false,
+      "actionable": false,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (github copilot, copilot, agent). À valider ou corriger à la main. Recoupé via « copilot ».",
+      "quality": 4.6
+    },
+    {
+      "id": "2026-11-23-dotnet-blog-local-models-dotnet-llama-windows",
+      "title": "Run local models in your .NET apps with Llama on Windows",
+      "summary": "Install Llama on Windows from Hugging Face and the llama.cpp team, download an open model, and call it from a .NET 11 C# file-based app. The post Run local models in your .NET apps with Llama on Windows appeared first on .NET Blog .",
+      "theme": "ia-locale",
+      "horizon": [
+        "H2",
+        "H3"
+      ],
+      "source": "dotnet-blog",
+      "url": "https://devblogs.microsoft.com/dotnet/local-models-dotnet-llama-windows/",
+      "lang": "en",
+      "publishedAt": "2026-11-23",
+      "collectedAt": "2026-11-30",
+      "relevance": 5,
+      "credibility": 5,
+      "novelty": 4,
+      "efficacy": 3,
+      "utility": 5,
+      "crossChecked": false,
+      "crossCheckWith": [],
+      "weakSignal": false,
+      "actionable": false,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (c#, .net 11, .net, local model). À valider ou corriger à la main.",
+      "quality": 4.35
+    },
+    {
+      "id": "2026-11-25-github-blog-how-to-choose-the-next-safe-step-in-appl",
+      "title": "How to choose the next safe step in application modernization",
+      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
+      "theme": "agents-ia",
+      "horizon": [
+        "H2",
+        "H3"
+      ],
+      "source": "github-blog",
+      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "lang": "en",
+      "publishedAt": "2026-11-25",
+      "collectedAt": "2026-11-30",
+      "relevance": 5,
+      "credibility": 5,
+      "novelty": 4,
+      "efficacy": 3,
+      "utility": 5,
+      "crossChecked": true,
+      "crossCheckWith": [
+        "https://devblogs.microsoft.com/dotnet/modernize-dotnet-apps-for-windows-arm64/",
+        "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
+      ],
+      "weakSignal": false,
+      "actionable": false,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (github copilot, copilot, agent). À valider ou corriger à la main. Recoupé via « copilot ».",
+      "quality": 4.35
+    },
+    {
+      "id": "2026-11-24-dotnet-blog-document-extraction-dotnet-preview",
+      "title": "Introducing DocumentExtractionClient (preview): Extract documents in .NET",
+      "summary": "Meet DocumentExtractionClient, a preview .NET API that turns PDFs, images, and other documents into structured content, with a set of starter providers to choose from. The post Introducing DocumentExtractionClient (preview): Extract documents in .NET appeared first on .NET Blog .",
+      "theme": "dotnet-csharp",
+      "horizon": [
+        "H1"
+      ],
+      "source": "dotnet-blog",
+      "url": "https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/",
+      "lang": "en",
+      "publishedAt": "2026-11-24",
+      "collectedAt": "2026-11-30",
+      "relevance": 3,
+      "credibility": 5,
+      "novelty": 4,
+      "efficacy": 4,
+      "utility": 3,
+      "crossChecked": false,
+      "crossCheckWith": [],
+      "weakSignal": false,
+      "actionable": true,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (.net). À valider ou corriger à la main.",
+      "quality": 3.95
+    },
+    {
+      "id": "2026-11-23-github-changelog-2026-11-23-issue-statuses-and-repository",
+      "title": "Issue statuses and repository boards are in public preview",
+      "summary": "Open or closed doesn't always tell you where an issue stands. You can now use more specific statuses to give your team and agents shared context about what's in flight&#8230; The post Issue statuses and repository boards are in public preview appeared first on The GitHub Blog .",
+      "theme": "agents-ia",
+      "horizon": [
+        "H2",
+        "H3"
+      ],
+      "source": "github-changelog",
+      "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
+      "lang": "en",
+      "publishedAt": "2026-11-23",
+      "collectedAt": "2026-11-30",
+      "relevance": 3,
+      "credibility": 5,
+      "novelty": 4,
+      "efficacy": 4,
+      "utility": 3,
+      "crossChecked": false,
+      "crossCheckWith": [],
+      "weakSignal": true,
+      "actionable": true,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (agent). À valider ou corriger à la main.",
+      "quality": 3.95
+    },
+    {
+      "id": "2026-11-20-dotnet-blog-ai-cross-platform-decision-matrix",
+      "title": "AI is Changing the Cross-Platform Decision Matrix",
+      "summary": "AI agents rebuilt a .NET MAUI app with platform UI in days. See what that cost to build, what it costs to maintain, and what changed at runtime, so you can weigh the same choice for your app. The post AI is Changing the Cross-Platform Decision Matrix appeared first on .NET Blog .",
+      "theme": "agents-ia",
+      "horizon": [
+        "H2",
+        "H3"
+      ],
+      "source": "dotnet-blog",
+      "url": "https://devblogs.microsoft.com/dotnet/ai-cross-platform-decision-matrix/",
+      "lang": "en",
+      "publishedAt": "2026-11-20",
+      "collectedAt": "2026-11-30",
+      "relevance": 4,
+      "credibility": 5,
+      "novelty": 3,
+      "efficacy": 3,
+      "utility": 4,
+      "crossChecked": false,
+      "crossCheckWith": [],
+      "weakSignal": false,
+      "actionable": false,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (.net, agent). À valider ou corriger à la main.",
+      "quality": 3.8
+    },
+    {
+      "id": "2026-11-17-dotnet-blog-nuget-staged-publishing",
+      "title": "Introducing staged publishing on NuGet.org",
+      "summary": "Stage and validate packages privately on NuGet.org, then approve their release when you are ready. The post Introducing staged publishing on NuGet.org appeared first on .NET Blog .",
+      "theme": "dotnet-csharp",
+      "horizon": [
+        "H1"
+      ],
+      "source": "dotnet-blog",
+      "url": "https://devblogs.microsoft.com/dotnet/nuget-staged-publishing/",
+      "lang": "en",
+      "publishedAt": "2026-11-17",
+      "collectedAt": "2026-11-30",
+      "relevance": 3,
+      "credibility": 5,
+      "novelty": 3,
+      "efficacy": 3,
+      "utility": 3,
+      "crossChecked": false,
+      "crossCheckWith": [],
+      "weakSignal": false,
+      "actionable": false,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (.net). À valider ou corriger à la main.",
+      "quality": 3.5
+    },
+    {
+      "id": "2026-11-17-github-blog-building-the-agent-host-protocol-for-ses",
+      "title": "Building the Agent Host Protocol for sessions that continue across devices",
+      "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog .",
+      "theme": "agents-ia",
+      "horizon": [
+        "H2",
+        "H3"
+      ],
+      "source": "github-blog",
+      "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "lang": "en",
+      "publishedAt": "2026-11-17",
+      "collectedAt": "2026-11-30",
+      "relevance": 3,
+      "credibility": 5,
+      "novelty": 3,
+      "efficacy": 3,
+      "utility": 3,
+      "crossChecked": false,
+      "crossCheckWith": [],
+      "weakSignal": false,
+      "actionable": false,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (agent). À valider ou corriger à la main.",
+      "quality": 3.5
+    }
+  ],
+  "weakSignals": [
+    "Issue statuses and repository boards are in public preview"
+  ],
+  "adjustments": {
+    "sources": [],
+    "keywords": [],
+    "horizons": []
+  },
+  "analysis": {
+    "conclusion": "8 informations conservées sur 30 lues. Notation automatique : à valider manuellement."
+  },
+  "kpis": {
+    "count": 8,
+    "relevance_rate": 50,
+    "quality_avg": 4,
+    "crosscheck_rate": 50,
+    "crosscheck_base": 4,
+    "weak_signals": 1,
+    "actionable_rate": 25,
+    "nonfr_rate": 100,
+    "authority_avg": 5,
+    "volume": 8,
+    "utility_avg": 3.88
+  },
+  "byTheme": {
+    "agents-ia": 5,
+    "ia-locale": 1,
+    "dotnet-csharp": 2
+  },
+  "byHorizon": {
+    "H2": 6,
+    "H3": 6,
+    "H1": 2
+  }
+}
