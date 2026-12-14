@@ -1,54 +1,52 @@
 {
-  "generatedAt": "2026-11-30T17:38:45.311Z",
-  "lastSession": "2026-11-30",
-  "nextSession": "2026-12-14",
+  "generatedAt": "2026-12-14T23:45:02.237Z",
+  "lastSession": "2026-12-14",
+  "nextSession": "2026-12-28",
   "intervalDays": 14,
   "kpis": {
-    "count": 8,
-    "relevance_rate": 50,
-    "quality_avg": 4,
-    "crosscheck_rate": 50,
-    "crosscheck_base": 4,
-    "weak_signals": 1,
-    "actionable_rate": 25,
+    "count": 11,
+    "relevance_rate": 72.7,
+    "quality_avg": 4.2,
+    "crosscheck_rate": 87.5,
+    "crosscheck_base": 8,
+    "weak_signals": 0,
+    "actionable_rate": 36.4,
     "nonfr_rate": 100,
     "authority_avg": 5,
-    "volume": 8,
-    "utility_avg": 3.88
+    "volume": 11,
+    "utility_avg": 4.18
   },
   "kpisCumulative": {
-    "count": 60,
-    "relevance_rate": 70,
-    "quality_avg": 4.09,
-    "crosscheck_rate": 64.1,
-    "crosscheck_base": 39,
+    "count": 71,
+    "relevance_rate": 70.4,
+    "quality_avg": 4.1,
+    "crosscheck_rate": 68.1,
+    "crosscheck_base": 47,
     "weak_signals": 6,
-    "actionable_rate": 38.3,
+    "actionable_rate": 38,
     "nonfr_rate": 100,
-    "authority_avg": 4.98,
-    "volume": 60,
-    "utility_avg": 3.95
+    "authority_avg": 4.99,
+    "volume": 71,
+    "utility_avg": 3.99
   },
   "byTheme": {
-    "agents-ia": 5,
-    "ia-locale": 1,
+    "agents-ia": 6,
+    "github-copilot": 3,
     "dotnet-csharp": 2
   },
   "byHorizon": {
     "H2": 6,
     "H3": 6,
-    "H1": 2
+    "H1": 5
   },
-  "weakSignals": [
-    "Issue statuses and repository boards are in public preview"
-  ],
+  "weakSignals": [],
   "adjustments": {
     "sources": [],
     "keywords": [],
     "horizons": []
   },
   "analysis": {
-    "conclusion": "8 informations conservées sur 30 lues. Notation automatique : à valider manuellement."
+    "conclusion": "11 informations conservées sur 30 lues. Notation automatique : à valider manuellement."
   },
   "examined": 30,
   "sessions": [
@@ -146,9 +144,363 @@
         "volume": 8,
         "utility_avg": 3.88
       }
+    },
+    {
+      "date": "2026-12-14",
+      "type": "automatique (flux RSS, notation par mots-clés)",
+      "count": 11,
+      "examined": 30,
+      "kpis": {
+        "count": 11,
+        "relevance_rate": 72.7,
+        "quality_avg": 4.2,
+        "crosscheck_rate": 87.5,
+        "crosscheck_base": 8,
+        "weak_signals": 0,
+        "actionable_rate": 36.4,
+        "nonfr_rate": 100,
+        "authority_avg": 5,
+        "volume": 11,
+        "utility_avg": 4.18
+      }
     }
   ],
   "items": [
+    {
+      "id": "2026-12-12-github-changelog-2026-12-11-gpt-6-3-astra-in-github-copil",
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .",
+      "theme": "agents-ia",
+      "horizon": [
+        "H2",
+        "H3"
+      ],
+      "source": "github-changelog",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "lang": "en",
+      "publishedAt": "2026-12-12",
+      "collectedAt": "2026-12-14",
+      "relevance": 5,
+      "credibility": 5,
+      "novelty": 5,
+      "efficacy": 4,
+      "utility": 5,
+      "crossChecked": true,
+      "crossCheckWith": [
+        "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+      ],
+      "weakSignal": false,
+      "actionable": true,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (github copilot, copilot, agentic, agent). À valider ou corriger à la main. Recoupé via « copilot ».",
+      "quality": 4.8,
+      "session": "2026-12-14"
+    },
+    {
+      "id": "2026-12-12-github-changelog-2026-12-11-two-fixes-to-copilot-usage-re",
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting appeared first on The GitHub Blog .",
+      "theme": "agents-ia",
+      "horizon": [
+        "H2",
+        "H3"
+      ],
+      "source": "github-changelog",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "lang": "en",
+      "publishedAt": "2026-12-12",
+      "collectedAt": "2026-12-14",
+      "relevance": 5,
+      "credibility": 5,
+      "novelty": 5,
+      "efficacy": 3,
+      "utility": 5,
+      "crossChecked": true,
+      "crossCheckWith": [
+        "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+      ],
+      "weakSignal": false,
+      "actionable": false,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (github copilot, copilot, agent). À valider ou corriger à la main. Recoupé via « copilot ».",
+      "quality": 4.6,
+      "session": "2026-12-14"
+    },
+    {
+      "id": "2026-12-12-github-changelog-2026-12-12-decision-models-in-github-cop",
+      "title": "Decision models in GitHub Copilot",
+      "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+      "theme": "github-copilot",
+      "horizon": [
+        "H1"
+      ],
+      "source": "github-changelog",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "lang": "en",
+      "publishedAt": "2026-12-12",
+      "collectedAt": "2026-12-14",
+      "relevance": 4,
+      "credibility": 5,
+      "novelty": 5,
+      "efficacy": 4,
+      "utility": 4,
+      "crossChecked": true,
+      "crossCheckWith": [
+        "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+      ],
+      "weakSignal": false,
+      "actionable": true,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (github copilot, copilot). À valider ou corriger à la main. Recoupé via « copilot ».",
+      "quality": 4.5,
+      "session": "2026-12-14"
+    },
+    {
+      "id": "2026-12-07-github-blog-copilot-fusion-1-among-coding-agents-at-",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+      "theme": "agents-ia",
+      "horizon": [
+        "H2",
+        "H3"
+      ],
+      "source": "github-blog",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "lang": "en",
+      "publishedAt": "2026-12-07",
+      "collectedAt": "2026-12-14",
+      "relevance": 5,
+      "credibility": 5,
+      "novelty": 4,
+      "efficacy": 3,
+      "utility": 5,
+      "crossChecked": true,
+      "crossCheckWith": [
+        "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+        "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+      ],
+      "weakSignal": false,
+      "actionable": false,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (copilot, coding agent, agentic, agent). À valider ou corriger à la main. Recoupé via « copilot ».",
+      "quality": 4.35,
+      "session": "2026-12-14"
+    },
+    {
+      "id": "2026-12-10-github-changelog-2026-12-10-programmatic-tool-calling-in-",
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
+      "theme": "github-copilot",
+      "horizon": [
+        "H1"
+      ],
+      "source": "github-changelog",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "lang": "en",
+      "publishedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "relevance": 4,
+      "credibility": 5,
+      "novelty": 4,
+      "efficacy": 4,
+      "utility": 4,
+      "crossChecked": true,
+      "crossCheckWith": [
+        "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+      ],
+      "weakSignal": false,
+      "actionable": true,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (github copilot, copilot). À valider ou corriger à la main. Recoupé via « copilot ».",
+      "quality": 4.25,
+      "session": "2026-12-14"
+    },
+    {
+      "id": "2026-12-01-dotnet-blog-build-a-decisionpowered-dotnet-agent-wit",
+      "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
+      "summary": "Build a .NET agent that uses Microsoft-Decision-1.1 to classify support tickets, return typed results, and run in Microsoft Foundry Hosted Agents without a conversational model. The post Build a .NET decision agent with Microsoft Agent Framework and Foundry appeared first on .NET Blog .",
+      "theme": "agents-ia",
+      "horizon": [
+        "H2",
+        "H3"
+      ],
+      "source": "dotnet-blog",
+      "url": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/",
+      "lang": "en",
+      "publishedAt": "2026-12-01",
+      "collectedAt": "2026-12-14",
+      "relevance": 5,
+      "credibility": 5,
+      "novelty": 3,
+      "efficacy": 3,
+      "utility": 5,
+      "crossChecked": false,
+      "crossCheckWith": [],
+      "weakSignal": false,
+      "actionable": false,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (.net, agent framework, agent). À valider ou corriger à la main.",
+      "quality": 4.1,
+      "session": "2026-12-14"
+    },
+    {
+      "id": "2026-11-30-github-blog-more-agents-fewer-blind-spots-inside-git",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+      "theme": "agents-ia",
+      "horizon": [
+        "H2",
+        "H3"
+      ],
+      "source": "github-blog",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "lang": "en",
+      "publishedAt": "2026-11-30",
+      "collectedAt": "2026-12-14",
+      "relevance": 5,
+      "credibility": 5,
+      "novelty": 3,
+      "efficacy": 3,
+      "utility": 5,
+      "crossChecked": true,
+      "crossCheckWith": [
+        "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+        "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+      ],
+      "weakSignal": false,
+      "actionable": false,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (github copilot, copilot, agent). À valider ou corriger à la main. Recoupé via « copilot ».",
+      "quality": 4.1,
+      "session": "2026-12-14"
+    },
+    {
+      "id": "2026-12-10-github-changelog-2026-12-10-github-desktop-4-0-account-aw",
+      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+      "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you. The post GitHub Desktop 4.0: Copilot-assisted and per-account commits appeared first on The GitHub Blog .",
+      "theme": "github-copilot",
+      "horizon": [
+        "H1"
+      ],
+      "source": "github-changelog",
+      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "lang": "en",
+      "publishedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "relevance": 4,
+      "credibility": 5,
+      "novelty": 4,
+      "efficacy": 3,
+      "utility": 4,
+      "crossChecked": true,
+      "crossCheckWith": [
+        "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+      ],
+      "weakSignal": false,
+      "actionable": false,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (github copilot, copilot). À valider ou corriger à la main. Recoupé via « copilot ».",
+      "quality": 4.05,
+      "session": "2026-12-14"
+    },
+    {
+      "id": "2026-12-10-github-changelog-2026-12-10-issue-artifacts-ga",
+      "title": "Issue artifacts are now generally available",
+      "summary": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio… The post Issue artifacts are now generally available appeared first on The GitHub Blog .",
+      "theme": "agents-ia",
+      "horizon": [
+        "H2",
+        "H3"
+      ],
+      "source": "github-changelog",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+      "lang": "en",
+      "publishedAt": "2026-12-10",
+      "collectedAt": "2026-12-14",
+      "relevance": 3,
+      "credibility": 5,
+      "novelty": 4,
+      "efficacy": 4,
+      "utility": 3,
+      "crossChecked": false,
+      "crossCheckWith": [],
+      "weakSignal": false,
+      "actionable": true,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (agent). À valider ou corriger à la main.",
+      "quality": 3.95,
+      "session": "2026-12-14"
+    },
+    {
+      "id": "2026-12-09-dotnet-blog-vllm-dotnet-aspire",
+      "title": "Serve open models with vLLM, .NET, and Aspire",
+      "summary": "Learn what vLLM is, run open models in a .NET AI chat app with Aspire, read scanned PDFs with a vision-language model, and deploy it all to Azure Container Apps serverless GPUs. The post Serve open models with vLLM, .NET, and Aspire appeared first on .NET Blog .",
+      "theme": "dotnet-csharp",
+      "horizon": [
+        "H1"
+      ],
+      "source": "dotnet-blog",
+      "url": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/",
+      "lang": "en",
+      "publishedAt": "2026-12-09",
+      "collectedAt": "2026-12-14",
+      "relevance": 3,
+      "credibility": 5,
+      "novelty": 4,
+      "efficacy": 3,
+      "utility": 3,
+      "crossChecked": false,
+      "crossCheckWith": [],
+      "weakSignal": false,
+      "actionable": false,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (.net). À valider ou corriger à la main.",
+      "quality": 3.75,
+      "session": "2026-12-14"
+    },
+    {
+      "id": "2026-12-07-dotnet-blog-jellyfin-semantic-search-dotnet-ai-stack",
+      "title": "Add semantic search to Jellyfin with the .NET AI stack",
+      "summary": "Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin. The post Add semantic search to Jellyfin with the .NET AI stack appeared first on .NET Blog .",
+      "theme": "dotnet-csharp",
+      "horizon": [
+        "H1"
+      ],
+      "source": "dotnet-blog",
+      "url": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/",
+      "lang": "en",
+      "publishedAt": "2026-12-07",
+      "collectedAt": "2026-12-14",
+      "relevance": 3,
+      "credibility": 5,
+      "novelty": 4,
+      "efficacy": 3,
+      "utility": 3,
+      "crossChecked": false,
+      "crossCheckWith": [],
+      "weakSignal": false,
+      "actionable": false,
+      "action": null,
+      "review": "auto",
+      "notes": "Notation automatique par mots-clés (.net). À valider ou corriger à la main.",
+      "quality": 3.75,
+      "session": "2026-12-14"
+    },
     {
       "id": "2026-11-30-github-blog-more-agents-fewer-blind-spots-inside-git",
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
